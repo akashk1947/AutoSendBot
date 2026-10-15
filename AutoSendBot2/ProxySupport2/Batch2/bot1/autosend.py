@@ -47,7 +47,7 @@ else:
     api_hash = input('Enter your API Hash: ')
     prompt_and_save_env(phone, api_id, api_hash)
     api_id = int(api_id)
-session = 'session'
+session = str(Path(__file__).resolve().parent / 'session')
 
 
 # --- FETCH FORMATS FROM SAVED MESSAGES ---

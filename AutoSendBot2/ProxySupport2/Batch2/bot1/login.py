@@ -45,7 +45,7 @@ else:
     api_id = int(api_id)
 
 # Exactly matches your previous session name
-session_name = "session"
+session_name = str(Path(__file__).resolve().parent / "session")
 
 # ========= MAIN LOGIN PROCESS =========
 async def main():

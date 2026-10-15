@@ -69,7 +69,7 @@ Power BI | Tableau & Many More
 ━━━━━━━━━━━━━━━━━━━━━━━
 
 No_DMs
-📲Only_WhatsAp: ¶1 ¶2441_45979""",
+📲Only_WhatsAp: ¶1 92441 45979""",
 
 """🎯 Struggling with Interviews? Let Experts Handle It!
 
@@ -79,7 +79,7 @@ No_DMs
 ✅ Safe, Secure & Instant Assistance
 
 No_DMs
-📲Only_WhatsAp: ¶1 ¶2441_45979
+📲Only_WhatsAp: ¶1 9244145979
 
 
 🛠️ Technologies We Cover:
@@ -100,7 +100,7 @@ No_DMs
 🌍 Global Support — USA 🇺🇸 | UK 🇬🇧 | India 🇮🇳 | Canada 🇨🇦 | Australia 🇦🇺
 
 No_DMs
-📲Only_WhatsAp: ¶1 ¶2441_45979"""
+📲Only_WhatsAp: ¶1 9244145979"""
 ]
 
 ROOT_DIR = Path(__file__).parent
@@ -152,27 +152,27 @@ async def fetch_group_links(client):
 
 # --- PROFILE ENFORCEMENT ---
 
-async def ensure_profile_name(client):
-    """Checks the bot account name and updates it to 'Interview Support' if it doesn't match."""
-    try:
-        me = await client.get_me()
-        current_first_name = me.first_name or ""
+# async def ensure_profile_name(client):
+#     """Checks the bot account name and updates it to 'Interview Support' if it doesn't match."""
+#     try:
+#         me = await client.get_me()
+#         current_first_name = me.first_name or ""
         
-        # Checking if it matches target name (ignoring trailing/leading spaces)
-        if current_first_name.strip().lower() != "interview support":
-            print(f"[PROFILE] Changing name from '{current_first_name}' to 'Interview Support'...")
-            # We set first_name to 'Interview Support' and clear last_name to prevent double-naming issues
-            await client(UpdateProfileRequest(first_name="Interview Support", last_name=""))
-            print("[PROFILE] Name updated successfully.")
-        else:
-            print("[PROFILE] Account name is already 'Interview Support'.")
-    except Exception as e:
-        print(f"[WARNING] Could not update profile name: {e}")
+#         # Checking if it matches target name (ignoring trailing/leading spaces)
+#         if current_first_name.strip().lower() != "interview support":
+#             print(f"[PROFILE] Changing name from '{current_first_name}' to 'Interview Support'...")
+#             # We set first_name to 'Interview Support' and clear last_name to prevent double-naming issues
+#             await client(UpdateProfileRequest(first_name="Interview Support", last_name=""))
+#             print("[PROFILE] Name updated successfully.")
+#         else:
+#             print("[PROFILE] Account name is already 'Interview Support'.")
+#     except Exception as e:
+#         print(f"[WARNING] Could not update profile name: {e}")
 
-# --- CORE SEND LOGIC ---
+# # --- CORE SEND LOGIC ---
 
 async def send_round(client, group_links):
-    skip_numbers = ["¶2441_45979", "92441_45979", "78148_37019", "8271737924", "9133817162", "9885074380", "7093493173"] 
+    skip_numbers = ["¶2441_45979", "92441_45979","92441", "92441 45979", "9279557995"]; 
     all_failed = True 
 
     for idx, group in enumerate(group_links, 1):
@@ -223,7 +223,7 @@ async def run_bot_round(bot_dir):
 
     try:
         # Run the profile name enforcement before handling groups or sending messages
-        await ensure_profile_name(client)
+        # await ensure_profile_name(client)
         
         group_links = list(dict.fromkeys(await fetch_group_links(client)))
         if not group_links:

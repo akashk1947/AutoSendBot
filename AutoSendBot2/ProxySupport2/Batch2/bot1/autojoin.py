@@ -55,7 +55,7 @@ else:
     prompt_and_save_env(phone, api_id, api_hash)
     api_id = int(api_id)
 # session_name = 'session'
-session_name = "session"
+session_name = str(Path(__file__).resolve().parent / "session")
 
 # ========= TIMING =========
 BATCH_SIZE = 5
