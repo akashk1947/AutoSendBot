@@ -69,7 +69,7 @@ Power BI | Tableau & Many More
 ━━━━━━━━━━━━━━━━━━━━━━━
 
 No_DMs
-📲Only_WhatsAp: ¶1 9244145979""",
+📲Only_WhatsAp: ¶1 92441 45979""",
 
 """🎯 Struggling with Interviews, Exam, assessment or online Test? 
 Let Experts Handle It!
@@ -175,7 +175,7 @@ async def ensure_profile_name(client):
 # --- CORE SEND LOGIC ---
 
 async def send_round(client, group_links):
-    skip_numbers = ["9244145979", "¶2441_45979", "+¶1 92441_45979", "+¶1 78148_37019", "+¶1 8271737924", "+¶1 9133817162", "+¶1 9885074380", "+¶1 7093493173"] 
+    skip_numbers = ["92441", "9244145979", "¶2441_45979", "+¶1 92441_45979", "+¶1 78148_37019", "+¶1 8271737924", "+¶1 9133817162", "+¶1 9885074380", "+¶1 7093493173"] 
     all_failed = True 
 
     for idx, group in enumerate(group_links, 1):

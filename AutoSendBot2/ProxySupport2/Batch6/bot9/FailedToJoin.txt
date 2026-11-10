@@ -1,0 +1,2 @@
+1. https://t.me/open_julfannetwork | Error: No user has "open_julfannetwork" as username
+2. https://t.me/infosys_exam_wipro | Error: No user has "infosys_exam_wipro" as username

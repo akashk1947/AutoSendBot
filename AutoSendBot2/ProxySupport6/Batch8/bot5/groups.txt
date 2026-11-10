@@ -21,7 +21,6 @@ https://t.me/salesforcesupports
 https://t.me/angularjsdev
 https://t.me/angular_ua_job
 https://t.me/proxyforreactjs
-https://t.me/React_JS_India
 https://t.me/reactjs_and_nodejs
 https://t.me/reactethiopa
 https://t.me/javascript_groups
@@ -33,3 +32,6 @@ https://t.me/nodejsn
 https://t.me/mernstackrpojectsunder100
 https://t.me/frontendo
 https://t.me/web_dev_support
+https://t.me/golang_us
+https://t.me/FreelanceJobSupport
+https://t.me/cosmicitjobs
