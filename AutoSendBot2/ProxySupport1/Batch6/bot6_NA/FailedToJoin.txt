@@ -1,2 +1,0 @@
-1. https://t.me/reactjs_jobs | Error: Nobody is using this username or the username is unacceptable (caused by ResolveUsernameRequest)
-2. https://t.me/ReactJs_fresher_jobs_bhubaneswar | Error: No user has "reactjs_fresher_jobs_bhubaneswar" as username
