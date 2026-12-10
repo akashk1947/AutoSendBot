@@ -1,2 +1,0 @@
-1. https://t.me/APITestingjobs | Error: The channel specified is private and you lack permission to access it. Another reason may be that you were banned from it (caused by JoinChannelRequest)
-2. https://t.me/automationtestingapi | Error: The channel specified is private and you lack permission to access it. Another reason may be that you were banned from it (caused by JoinChannelRequest)
